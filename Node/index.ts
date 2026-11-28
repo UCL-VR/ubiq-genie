@@ -11,6 +11,7 @@ export { FileServer } from './components/file_server';
 export { MediaReceiver } from './components/media_receiver';
 export { MessageReader } from './components/message_reader';
 export { VoipReceiver } from './components/voip_receiver';
+export { AudioSender } from './components/audio_sender';
 
 // --- Services ---
 export { BaseService } from './services/base/service';
