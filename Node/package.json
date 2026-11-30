@@ -1,6 +1,6 @@
 {
   "name": "@ucl-vr/ubiq-genie",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A framework for building server-assisted collaborative mixed reality applications with Ubiq",
   "type": "module",
   "main": "dist/index.js",
