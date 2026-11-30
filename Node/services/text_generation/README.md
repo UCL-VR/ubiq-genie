@@ -8,8 +8,8 @@ Manages a child process that generates text responses from text prompts.
 |----------|---------|-------------|--------------|
 | `openai` | OpenAI ChatGPT API (Python) | `OPENAI_API_KEY` env var | singleton |
 | `huggingface` | HuggingFace Transformers (Python) | GPU with ~12-14 GB VRAM for 4B models | singleton |
-| `llama-cpp` | node-llama-cpp GGUF (Node.js) | Auto-downloads GGUF models from HuggingFace | singleton |
-| `ollama` | Ollama API (Node.js) | `ollama serve` running | singleton |
+| `llama-cpp` | node-llama-cpp GGUF (Node.js) | `npm install node-llama-cpp` (optional peer dep); auto-downloads GGUF models from HuggingFace | singleton |
+| `ollama` | Ollama API (Node.js) | `npm install ollama` (optional peer dep) and `ollama serve` running | singleton |
 
 ## Config-Driven Usage
 
